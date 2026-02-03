@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>View Events</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <center>
+        <!-- <h2 class="up">Scheduled Events</h2> -->
+
+        <h2 >Scheduled Events</h2>
+    </center>
+
+    <table>
+        <tr>
+            <th>Type</th>
+            <th>Name</th>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Location</th>
+            <th>Action</th>
+        </tr>
+
+        {% for event in events %}
+        <tr>
+            <td>{{ event.type }}</td>
+            <td>{{ event.name }}</td>
+            <td>{{ event.date }}</td>
+            <td>{{ event.time }}</td>
+            <td>{{ event.location }}</td>
+            <td>
+            <td>
+                <a href="/update/{{ loop.index0 }}">Update</a>
+                <a href="/delete/{{ loop.index0 }}">Delete</a>
+            </td>
+
+            </td>
+           
+        </tr>
+        {% endfor %}
+    </table>
+
+    <center><a href="/">Back</a></center>
+
+</body>
+
+</html>

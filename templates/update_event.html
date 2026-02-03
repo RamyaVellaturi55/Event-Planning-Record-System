@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Event</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="create-bg">
+
+<center><h2>Update Event</h2></center>
+
+<form method="POST">
+
+    <select name="event_type" required>
+        <option selected>{{ event.type }}</option>
+        <option>Birthday</option>
+        <option>Engagement</option>
+        <option>Marriage</option>
+        <option>Conference</option>
+        <option>Party</option>
+        <option>Meeting</option>
+    </select>
+
+    <input type="text" name="event_name" value="{{ event.name }}" required>
+
+    <input type="date" name="event_date" value="{{ event.date }}" required>
+
+    <input type="time" name="event_time" value="{{ event.time }}" required>
+
+    <input type="text" name="location" value="{{ event.location }}" required>
+
+    <button type="submit">Update Event</button>
+</form>
+
+<center><a href="/view">Back</a></center>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Event</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<center> <h2>Schedule Event</h2></center>
+
+<form method="POST">
+
+    <select name="event_type" required>
+        <option value="">-- Select Event Type --</option>
+        <option>Birthday</option>
+        <option>Engagement</option>
+        <option>Marriage</option>
+        <option>Conference</option>
+        <option>Party</option>
+        <option>Meeting</option>
+    </select><br><br>
+
+    <input class="in" type="text" name="event_name" placeholder="Event Name" required><br><br>
+
+    <input class="in" type="date" name="event_date" required><br><br>
+
+    <input class="in" type="time" name="event_time" required><br><br>
+
+    <input class="in" type="text" name="location" placeholder="Location" required><br><br>
+
+    <button type="submit">Book Event</button>
+
+</form>
+
+<center><a href="/">Back</a></center>
+
+</body>
+</html>
